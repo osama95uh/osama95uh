@@ -1,1 +1,1 @@
-![Loading Animation](https://waveify.onrender.com/api/loader?type=spinner&color=%23007CF0&size=40&speed=1&width=100&height=100)
+![Terminal Demo](https://waveify.onrender.com/api/terminal?commands=npm+install%2Cnpm+run+dev%2Cecho+%22Hello+World%22&theme=modern&speed=50&cursor=true&prompt=%24+&width=800&height=400&fontSize=14&showHeader=true&title=Terminal&githubMode=false&commandType=auto)
